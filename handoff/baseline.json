@@ -1,0 +1,597 @@
+{
+ "replitFolder": "artifacts/shadikabbo",
+ "packages": [
+  "@tailwindcss/vite",
+  "@tanstack/react-query",
+  "@vitejs/plugin-react",
+  "flag-icons",
+  "lucide-react",
+  "react",
+  "react-dom",
+  "tailwindcss",
+  "vite"
+ ],
+ "files": {
+  "src/App.tsx": {
+   "sha256": "b26e56dc643c53c2973af64f148c3bac54e160cf74c61c019c0028a71fa9af02",
+   "apiLinks": [
+    "/api/admin/revision",
+    "/api/admin/snapshot/profiles",
+    "/api/admin/snapshot/users",
+    "/api/payments/eps/create",
+    "/api/profiles/",
+    "MemberProfile",
+    "assignAdminMembership",
+    "assignProfileToMe",
+    "assignUserRole",
+    "completeRegistration",
+    "createProposal",
+    "customFetch",
+    "getAdminDashboardSummary",
+    "getGetAdminDashboardSummaryQueryKey",
+    "getGetAdminPaymentsQueryKey",
+    "getGetAdminProfileFilterOptionsQueryKey",
+    "getGetCurrentMembershipQueryKey",
+    "getGetMeQueryKey",
+    "getGetMemberProfileFilterOptionsQueryKey",
+    "getGetMyProfileQueryKey",
+    "getGetMyProposalQuotaQueryKey",
+    "getGetPublicProfileFilterOptionsQueryKey",
+    "getGetSiteSettingsQueryKey",
+    "getListAdminPaidUsersQueryKey",
+    "getListAdminProfilesQueryKey",
+    "getListAdminUsersQueryKey",
+    "getListMemberProfilesQueryKey",
+    "getListMembershipPlansQueryKey",
+    "getListProposalsQueryKey",
+    "getListPublicProfilesQueryKey",
+    "getListRegistrationOptionsQueryKey",
+    "listAdminProfiles",
+    "listAdminUsers",
+    "transferAdminUserToPaid",
+    "updateAdminAccount",
+    "updateAdminProfileStatus",
+    "updateAdminUserStatus",
+    "updateProfile",
+    "updateProposalStatus",
+    "updateSiteSettings",
+    "useCreateAdminAccount",
+    "useDeleteAdminProfile",
+    "useGetAdminProfileFilterOptions",
+    "useGetCurrentMembership",
+    "useGetMe",
+    "useGetMemberProfileFilterOptions",
+    "useGetMyProfile",
+    "useGetMyProposalQuota",
+    "useGetPublicProfileFilterOptions",
+    "useGetSiteSettings",
+    "useListAdminProfiles",
+    "useListMemberProfiles",
+    "useListMembershipPlans",
+    "useListProposals",
+    "useListPublicProfiles",
+    "useListRegistrationOptions"
+   ]
+  },
+  "src/apiAdapter.ts": {
+   "sha256": "3c5bf829ac46d9049de36b7ef4f46a19ec19cb44e4114e913006b3da274a2d67",
+   "apiLinks": [
+    "/api/storage",
+    "/api/storage/objects/",
+    "/api/storage/profile-photos/",
+    "Me",
+    "MemberProfile",
+    "MembershipPlan",
+    "Profile",
+    "Proposal",
+    "PublicProfile",
+    "SiteSettings"
+   ]
+  },
+  "src/assets/eps/footer-desktop-dark.png": {
+   "sha256": "6aec6448b0e10ccd2bf697a31ae45de6b728b48be2ac82e78753ed76ffa472ae"
+  },
+  "src/assets/eps/footer-mobile-dark.png": {
+   "sha256": "8dcb311c49616dfd734fa15f2a8934ec6828cf77ea18e5bc3057bbc1d58722bc"
+  },
+  "src/assets/eps/pay-with-eps.png": {
+   "sha256": "3e79a384d520e721c810f30347dd2c5f6bf8a4c6e8b0bd51844018c3315b7210"
+  },
+  "src/assets/international-connection-fest.jpg": {
+   "sha256": "f2d0a259005537ca35ad948ad5d3e5c03292f8d7491528fa341def6f3d5769bc"
+  },
+  "src/auth/LocalAuthContext.tsx": {
+   "sha256": "8acd59181449d358f3af71a7c4ad498833e483375e75ee50ad6a972b92410597",
+   "apiLinks": [
+    "LocalAuthSession",
+    "LocalRegistrationInput",
+    "Me",
+    "getLocalSession",
+    "loginLocalAccount",
+    "logoutLocalAccount",
+    "registerLocalAccount",
+    "setCsrfToken"
+   ]
+  },
+  "src/components/admin/AdminAccessDashboard.tsx": {
+   "sha256": "1e6f7268b5748a4ca87c6a6fa325b14bf9d6b4112710161454780a9f63341c0f",
+   "apiLinks": [
+    "AdminDashboardSummary"
+   ]
+  },
+  "src/components/admin/AdminDashboard.tsx": {
+   "sha256": "a2c7d454513c7c6af9968e0d27a6bacc7abdc63ad3dae397bbc478ca9c88abbc"
+  },
+  "src/components/admin/ApprovalBadge.tsx": {
+   "sha256": "6815e37ebe2152f836404136de136304feb2dbd9c2f29cc6b7f983177eeb5b46"
+  },
+  "src/components/admin/CandidateLoginReset.tsx": {
+   "sha256": "2366b926ba6b715475485fbd0c37641f6a821c34a0950592c368680e689b2f1d",
+   "apiLinks": [
+    "resetLocalPassword"
+   ]
+  },
+  "src/components/admin/CandidateTable.tsx": {
+   "sha256": "0cbc2572aa8dde443a7fff73143d3bc142b9eb2e8c82cfb5047e72b9a248b8cd",
+   "apiLinks": [
+    "getListAdminMembershipPlansQueryKey",
+    "useListAdminMembershipPlans"
+   ]
+  },
+  "src/components/admin/ImageCropDialog.tsx": {
+   "sha256": "908e012237f4236aff4e5aedb05fac73b959361224d1d7f6c18966bb52c494d0"
+  },
+  "src/components/admin/MyAssignTab.tsx": {
+   "sha256": "381f930594d4111fa844f4e9c6ea26c76daea1d4bba11bbb48cad131f3438569",
+   "apiLinks": [
+    "CounselorNote",
+    "getListMyAssignmentNotesQueryKey",
+    "listMyAssignmentNotes",
+    "saveMyAssignmentNote"
+   ]
+  },
+  "src/components/admin/ProfileCompletionIndicator.tsx": {
+   "sha256": "440e7679fe9b8a95cf10e55ad1c893f1d4cea704047f70813c808e868b61ac1f"
+  },
+  "src/components/admin/RegistrationOptionsManager.tsx": {
+   "sha256": "30902f049338b186019612873bd21ea8a4785be38fa369403d439eac8ea60653",
+   "apiLinks": [
+    "RegistrationOption",
+    "RegistrationOptionInput",
+    "getListAdminRegistrationOptionsQueryKey",
+    "getListRegistrationOptionsQueryKey",
+    "useCreateRegistrationOption",
+    "useDeleteRegistrationOption",
+    "useListAdminRegistrationOptions",
+    "useUpdateRegistrationOption"
+   ]
+  },
+  "src/components/admin/RegistrationTrendChart.tsx": {
+   "sha256": "8f600e03a0591fda73bbeae0cdba3fa9d40ccbd09e2a230ce2ec5972c81f2927"
+  },
+  "src/components/admin/SiteControlCMS.tsx": {
+   "sha256": "9933cb8b0fb98c3820e0a44354916e61fb550ca291154ec9b43ed5ede26609fa",
+   "apiLinks": [
+    "/api/storage/public-preview-objects",
+    "requestUploadUrl"
+   ]
+  },
+  "src/components/admin/StaffSidebar.tsx": {
+   "sha256": "c2aad56cac60a58dbe86885cd802d4e3d6d0a206a7b0b2df88fdc7b273285c86"
+  },
+  "src/components/admin/SuperAdminDashboard.tsx": {
+   "sha256": "f48bb5df9e5330c3488a5f3bec4a8bce24bc2272fe928da01d988d3b8bd4e6e0",
+   "apiLinks": [
+    "AdminDashboardSummary"
+   ]
+  },
+  "src/components/admin/SuperAdminHomepageBannerTab.tsx": {
+   "sha256": "409338e059eaf93d6ccc5f356e097d0a9820a035222126ade991e52a38fbfa63",
+   "apiLinks": [
+    "/api/storage/public-preview-objects",
+    "requestUploadUrl"
+   ]
+  },
+  "src/components/admin/SuperAdminHomepageDesignTab.tsx": {
+   "sha256": "be951135afab10807f53b5c140a39364dafd5e156f5cdac0ef87f50bd94b3b7f",
+   "apiLinks": [
+    "/api/storage/public-preview-objects",
+    "requestUploadUrl"
+   ]
+  },
+  "src/components/admin/SuperAdminMembershipTab.tsx": {
+   "sha256": "988c09984a6ad352b46156a9042fdf20ece33de35607c3c40406953a41f0a062",
+   "apiLinks": [
+    "getListAdminMembershipPlansQueryKey",
+    "getListMembershipPlansQueryKey",
+    "useListAdminMembershipPlans",
+    "useUpdateMembershipPlan"
+   ]
+  },
+  "src/components/admin/SuperAdminModals.tsx": {
+   "sha256": "b92591fe5945ae719057e01ded610ee5b7636840d4a681ac46c24ff82c6d44ec",
+   "apiLinks": [
+    "/api/storage",
+    "/api/storage/public-preview-objects",
+    "getListRegistrationOptionsQueryKey",
+    "useListRegistrationOptions"
+   ]
+  },
+  "src/components/admin/SuperAdminPaidUsersTab.tsx": {
+   "sha256": "0f60f04d07d736bebe404490ff7448e38eb6fdb11bdd5a804a31eb5b6e35d85d",
+   "apiLinks": [
+    "getListAdminPaidUsersQueryKey",
+    "useListAdminPaidUsers"
+   ]
+  },
+  "src/components/admin/SuperAdminPaymentsTab.tsx": {
+   "sha256": "04df8eca9dcae4826787afd34debf22c7d18676e31046292ce28ac7c9880340b",
+   "apiLinks": [
+    "/api/admin/payments",
+    "GetAdminPaymentsStatus",
+    "customFetch",
+    "getAdminPayments",
+    "getGetAdminPaymentsQueryKey",
+    "useGetAdminPayments",
+    "useRecheckAdminPayment"
+   ]
+  },
+  "src/components/admin/SuperAdminPopupAdTab.tsx": {
+   "sha256": "ed8137639035b2bdfd5c90ca73f0d6c68a2e31d02029f0eeaf46072ba38954a5",
+   "apiLinks": [
+    "/api/storage/public-preview-objects",
+    "requestUploadUrl"
+   ]
+  },
+  "src/components/admin/SuperAdminSuccessStoriesTab.tsx": {
+   "sha256": "149b0b5b61af9382be779a4454062987f8df4480d97507380074b48ed69d0e67",
+   "apiLinks": [
+    "/api/storage/public-preview-objects",
+    "getListAdminSuccessStoriesQueryKey",
+    "getListPublicSuccessStoriesQueryKey",
+    "getListSuccessStoriesQueryKey",
+    "requestUploadUrl",
+    "useCreateSuccessStory",
+    "useDeleteSuccessStory",
+    "useListAdminSuccessStories",
+    "useUpdateSuccessStory"
+   ]
+  },
+  "src/components/auth/LoginModal.tsx": {
+   "sha256": "d8880f882c9861c0c59d453e5285249d2efdc6f02eb89fbb8ed9de1e68f3df41"
+  },
+  "src/components/auth/RegistrationFlow.tsx": {
+   "sha256": "82ac03830f44ae5e521c1585ff41e47ffab8a72af83dfda40b496d56920bb85f",
+   "apiLinks": [
+    "/api/storage",
+    "Profile",
+    "completeRegistration",
+    "getGetMeQueryKey",
+    "getGetMyProfileQueryKey",
+    "getMyProfile",
+    "saveRegistrationDraft",
+    "updateProfile"
+   ]
+  },
+  "src/components/auth/registrationValidation.test.mjs": {
+   "sha256": "09f4a0e3bb531eb5c38c2c51d54097b3d5d429bdc11fd2e96cd5a4d830668cfc"
+  },
+  "src/components/auth/registrationValidation.ts": {
+   "sha256": "c9b4420d5c4b1cf06e577bd824e05047286baddd434299b7d316be87c40fa5b0"
+  },
+  "src/components/common/AppErrorBoundary.tsx": {
+   "sha256": "edba3ad8983dc894bb008de542640da9ac1d6d525a5b5f8b84a6874beffac71f"
+  },
+  "src/components/common/BrandLogo.tsx": {
+   "sha256": "3b5f18bd8256c37c75e59adf6b7520bf405366cc1d0fd135011a974eb991c080"
+  },
+  "src/components/common/Footer.tsx": {
+   "sha256": "42d4807c93e5fa230f726a1ca11c6627d894d8f597089dafe551c16f72d8024e"
+  },
+  "src/components/common/Navbar.tsx": {
+   "sha256": "353a3db02f4ac6204b56716fb459082993b960a1e3e65d7124a922dadb06b076"
+  },
+  "src/components/common/PhoneWithCountryFlag.tsx": {
+   "sha256": "4c75110b20eb9661d8c26d9b04e3828ddb5f577b17cd4ae9e12522614585225e"
+  },
+  "src/components/common/ProfileCv.tsx": {
+   "sha256": "8429df4bab1219e98dc75bc59368fafea83568ff7f6bf437a805e11e5d8bc3f7"
+  },
+  "src/components/common/PushNotifications.tsx": {
+   "sha256": "9096e4c609a46cc27635007ec1343e6b2b9adf34a786001a5b9582c2ba2886c1",
+   "apiLinks": [
+    "PushSubscriptionInput",
+    "getGetPushNotificationStatusQueryKey",
+    "useGetPushNotificationConfig",
+    "useGetPushNotificationStatus",
+    "useSubscribeToPushNotifications",
+    "useUnsubscribeFromPushNotifications"
+   ]
+  },
+  "src/components/common/SearchableSelect.tsx": {
+   "sha256": "4aeb52c2b2fb2310137c23bb041ffbdeae40937ba91b085be5ee6d88455f3cbe"
+  },
+  "src/components/common/ShadikabboAuthorityDeskCard.tsx": {
+   "sha256": "4c3f68f3c2c1213d4058675236714fcb37963dc14fe92c103f7c248eb0f7a048"
+  },
+  "src/components/common/ThumbAvatar.tsx": {
+   "sha256": "45bf41db33523d4bf8afa31c7e1b5ba2b2236c554472f0d8c4923a577bcc96c2"
+  },
+  "src/components/common/Toast.tsx": {
+   "sha256": "35b47beec5ef8f37c1f165ce0d6c6860b70ddb59d8f7ad1c190db261645302a6"
+  },
+  "src/components/common/useDialogDismiss.ts": {
+   "sha256": "59dfa0d5ca727c7ee747814da33e3e8a8d249cdd22e220ff833d01b13add3b61"
+  },
+  "src/components/dashboard/EditBiodataSection.tsx": {
+   "sha256": "238d0c24fd88dc3ddfa3d5bc185ee7e53113376e93b6c165ffcb773bf867581a",
+   "apiLinks": [
+    "/api/storage",
+    "getListRegistrationOptionsQueryKey",
+    "useListRegistrationOptions"
+   ]
+  },
+  "src/components/dashboard/ShadikabboLiveChatModal.tsx": {
+   "sha256": "9297d31d76ddbf0e8492e3ce91413921803c5fad2a4d09b3c8e134cedba6aa0f"
+  },
+  "src/components/dashboard/UserDashboard.tsx": {
+   "sha256": "e55bdd93003114a9ad340dc8153dc7702bf5670f4a9944e84d9ba105f9b1e006",
+   "apiLinks": [
+    "getGetMyProfileViewSummaryQueryKey",
+    "getGetMyProposalQuotaQueryKey",
+    "useGetMyProfileViewSummary",
+    "useGetMyProposalQuota"
+   ]
+  },
+  "src/components/home-v2/HeroV2.tsx": {
+   "sha256": "d70be3f3e5824c1dc771f413b2662c9222c3b266d5a19e403b520dc68cf9ccbf"
+  },
+  "src/components/home-v2/HomeLang.tsx": {
+   "sha256": "3cbc2ede4d608ee79edb76730b18733c124752de19368f0e8d4f43504a21fe14"
+  },
+  "src/components/home-v2/HomeStory.tsx": {
+   "sha256": "1426b59eff35645d536cbe755ddc725e9388f369562f3c95a25cf38879474102"
+  },
+  "src/components/home-v2/HomeV2Motion.tsx": {
+   "sha256": "3d5bdbe32e4ef5658c50f4ab1625a66c236e6d7ce1b6676bcb938a618f4a3cdf"
+  },
+  "src/components/home-v2/flags.ts": {
+   "sha256": "eb4e77214a00f5d85b6f442614d97ce09c47ed3b9d99a54e1711e49f8d119aba"
+  },
+  "src/components/home-v2/home-v2.css": {
+   "sha256": "0f35fd647f2343d4705ec702069b0f7786139f289896543b7dd059080838a067"
+  },
+  "src/components/home-v2/homeV2Dict.ts": {
+   "sha256": "88d54aaed1eab66799be3235245f2428971c1ebec1c740161d6583fdfc6d81e2"
+  },
+  "src/components/home-v2/img.ts": {
+   "sha256": "6bb09d996a53195d54415fa4c5bc793ac5f44a75616479ef52a049385afa690a"
+  },
+  "src/components/home-v2/index.ts": {
+   "sha256": "d2eef3819b7c5805f0a52ee1ba0dfcc1605b4bb49f4f5b61a9aef249b009e361"
+  },
+  "src/components/home-v2/nav-v2.css": {
+   "sha256": "b4897f3b89d6107ac36352c0a5d6aeae520b198c259def0e92d9e63bcf773922"
+  },
+  "src/components/layout/DashboardShell.tsx": {
+   "sha256": "c3908003f65a4f777ff86e181b99d5efe67b68b937b7006a714fbe2c5505d3ac"
+  },
+  "src/components/public/AboutPage.tsx": {
+   "sha256": "381c5d5878979c0eb2b5913a42c70c04f92ee1d2e0e91b47bc2a38c8862d48d4"
+  },
+  "src/components/public/CountryCategoriesSection.tsx": {
+   "sha256": "c738bb0839d992306d84dbec5b4866f742ebbe37e28c7e203f21bdef85fab6f2"
+  },
+  "src/components/public/FreeUserRestrictedProfileView.tsx": {
+   "sha256": "1573a192e96cd2745d3fc268f3988187158b932bf058c6e210d475647a8a9fb9"
+  },
+  "src/components/public/HeroPhotoCarousel.tsx": {
+   "sha256": "94fe8dd22e2cbe336c524dd2b96974c0f6e347d926a8329465e78af3fd94a64a"
+  },
+  "src/components/public/HeroSection.tsx": {
+   "sha256": "ca2274a95713b3d16d13e8c9701605a0df215e784905a9284afa1010d667d6c7"
+  },
+  "src/components/public/HomePromoBanner.tsx": {
+   "sha256": "9b88f046e83c517638ad6f27bf652a7811dab95d5570106eb2407cc9d529ddfc"
+  },
+  "src/components/public/MatchmakingServicesSection.tsx": {
+   "sha256": "60cb14f51f6f9ce780905b4ef73a52029d0a877643506ac6f4508a93936071a2"
+  },
+  "src/components/public/MembershipSection.tsx": {
+   "sha256": "58af7ea94aaf8986336a1a328322d27671adb23995032de0324a45b1dbe2fb27",
+   "apiLinks": [
+    "/api/payments/eps/status",
+    "customFetch"
+   ]
+  },
+  "src/components/public/PopupAd.tsx": {
+   "sha256": "b1a994b3f2707bbca141617a29141d03ec4a1d38d8bc59bc82f6221f83312d21"
+  },
+  "src/components/public/ProfileDetailModal.tsx": {
+   "sha256": "ac94c58c43e83053d8c7187c5d839f61440fa20f52db6705abc9134f327a6ed2"
+  },
+  "src/components/public/ProfileDiscovery.tsx": {
+   "sha256": "d334670f7d4247207cdd98b36788dd794293b506e7fbe8c342899ea0ed6ab1df"
+  },
+  "src/components/public/ReviewTimeline.tsx": {
+   "sha256": "d0c66a44af7d7f4ba15c4d01f63c2ba91028698e41aa1d2f5629570c126ffcf7",
+   "apiLinks": [
+    "/api/storage/public-preview-objects",
+    "getListReviewsQueryKey",
+    "requestUploadUrl",
+    "useCreateReview",
+    "useCreateReviewComment",
+    "useDeleteReview",
+    "useLikeReview",
+    "useListReviews",
+    "useUnlikeReview",
+    "useUpdateReview"
+   ]
+  },
+  "src/components/public/SuccessStoriesSection.tsx": {
+   "sha256": "4595e863e0949c9935263d63ba137d2b9520bc086f4c191888f5bd0a159c68be",
+   "apiLinks": [
+    "useListPublicSuccessStories"
+   ]
+  },
+  "src/components/public/profile-directory.css": {
+   "sha256": "0fd247b4252a362847488fde1e16588f0cb95172a1fe2625fd7de6db6f07f2d5"
+  },
+  "src/data/locationData.ts": {
+   "sha256": "fdaebcd64b38af24c2f86299bfe20298606bf50417a895017e3df64fac3daff7"
+  },
+  "src/data/mockData.ts": {
+   "sha256": "fe314a6efbe65826ffe6f7eb7c271f55576deec83f17b4a357d3a6930d9fd096",
+   "replitSha256": "646a44087e8cfcb3e8f017b0e90528ea7e845fa638fa5497cc63fc1d8d765e6f",
+   "apiLinks": [
+    "/api/storage/public-preview-objects/objects/uploads/2f469bd9-c3a2-4cc3-bea3-cb44ee923629",
+    "/api/storage/public-preview-objects/objects/uploads/3066c900-b4b6-4436-91d5-d04e3630b7d4",
+    "/api/storage/public-preview-objects/objects/uploads/8fdb0d18-15cc-4118-8e05-26b95d697870"
+   ]
+  },
+  "src/data/mockReviews.ts": {
+   "sha256": "206a1976fcee075c71bce904d8d0b2e30bf9468c19c589f161f4bcef0822b14d"
+  },
+  "src/data/professionData.ts": {
+   "sha256": "f1b4b163b704c4417a5696ceb9caadea43eb0fcb43179e6f0fcbd563ae5d51fb"
+  },
+  "src/data/registrationOptions.test.mjs": {
+   "sha256": "cfb22b582e6efbaf961c4ca5244767c0dfb58045c6370b8237afe89d6c50ee3b"
+  },
+  "src/data/registrationOptions.ts": {
+   "sha256": "bbaff2f409e5b9fdd2e6a1837326fd996ee3dfe3406702c484f3dd1e9066f61a"
+  },
+  "src/index.css": {
+   "sha256": "95ee9322ca14200c87d09741195ac637b45562a380ca7163e8c06bb74d2d2316"
+  },
+  "src/main.tsx": {
+   "sha256": "33262a41f430bf5a20bb231430935c48bfd52c7501e1add6ef099db129ef80f3"
+  },
+  "src/pwa.ts": {
+   "sha256": "d28a345b1a830a084018b9ae5062c2946db5a8fd4c8727396391ed0a25715885"
+  },
+  "src/types.ts": {
+   "sha256": "319fe18c8b94a902a41fb1985aad985d2f00b8fd4064a4a84040b09dafba435d"
+  },
+  "src/utils/adminProfiles.ts": {
+   "sha256": "77c93b32f642fe25e8be86219034c9bce36c725f42f74d81a0420b2ba8d4efe8"
+  },
+  "src/utils/appRoutes.ts": {
+   "sha256": "aab39b9c02c90ea8d55bd32025a03d292aa82c57c1b9199456d1d7cf0660a3d4"
+  },
+  "src/utils/calendarDate.ts": {
+   "sha256": "df4a710242782e5c70bf9d4a0f3848cb64a4f951fbe8867d8f97b48b762373fa"
+  },
+  "src/utils/flagIcons.ts": {
+   "sha256": "694e294f90881a0ef02ebf3cdf8dce4ecfe61ee7f3ccd48fdc082570d94b6fb8"
+  },
+  "src/utils/optionCategoriesFromGrouped.ts": {
+   "sha256": "8b590c196b4bea828abf2bcf1f73a694ca02f7b3dd520f39b388c16f88c75580"
+  },
+  "src/utils/paymentBilling.ts": {
+   "sha256": "13f96410eb3b59b544d1af9181f415890c01c1edbbc33fce28f7c6fe233f3304"
+  },
+  "src/utils/profileCompletion.ts": {
+   "sha256": "bc1959c670a49a7f8891a7a750a389182fd940d6f5fca227ecd99e93233cc8f6"
+  },
+  "src/utils/profilePhotoUpload.ts": {
+   "sha256": "14eb108d058bb89ee632fd1a7e4b35b5b24105d3d6d8714c1918b5440417d969",
+   "apiLinks": [
+    "requestUploadUrl"
+   ]
+  },
+  "src/utils/registrationCategories.ts": {
+   "sha256": "69e8ab93447b45059dd65731d2b88ad4b7e56b29c9596591ab864d68167f2e54"
+  },
+  "public/eps/checkout.png": {
+   "sha256": "dc13e9a0466876628d9ba3ca1731c103288cec5bdff8b6d8d1855f4d0c8e0fdd"
+  },
+  "public/eps/footer-desktop-dark.png": {
+   "sha256": "b682e711c6a20c76b6006454adb1ff87ac4b46e67ad3a4fb7186edca80a2c97e"
+  },
+  "public/eps/footer-desktop-light.png": {
+   "sha256": "0d5abc30ec35eeb6671ff99f36bacbe1c1957c0464de8cd5d51f067003809727"
+  },
+  "public/eps/footer-mobile-dark.png": {
+   "sha256": "118a93a65882e2c998e48e013c95c15650e73fc9ba13ef64c96a77014acd042a"
+  },
+  "public/eps/footer-mobile-light.png": {
+   "sha256": "08ecae7fa87737823f9fcaa837e0c1b025ee00c71e77383d77d4b0173c03a60e"
+  },
+  "public/favicon.svg": {
+   "sha256": "8ffbde9092b1fa4de97c9481b76f518b131268c82e7c555041925225b1dab6e0"
+  },
+  "public/home-v2/couple-bd.webp": {
+   "sha256": "9d4258de74a424f5630f5416130bd3ef8725546edc1856089b522b63a2db234c"
+  },
+  "public/home-v2/couple-ca.webp": {
+   "sha256": "e6d8294994080314ff775bf85623cad8f7df370d56600652ca689c8fe47c8255"
+  },
+  "public/home-v2/couple-uk.webp": {
+   "sha256": "42a0ea992d16a626ce02c03d9e0f9bb23120a3b4fc3e0d9cfd30f07737909406"
+  },
+  "public/home-v2/couple-us.webp": {
+   "sha256": "a77c19e5aaf9dd95f7ed5adef0f919c40f1b344d0e1b71c75a8e31f294f230e4"
+  },
+  "public/home-v2/hero-couple-1600.webp": {
+   "sha256": "54484acf36147f5a21dc41487c23f56398ea187ec398101d78058b9b2454f329"
+  },
+  "public/home-v2/hero-couple-960.webp": {
+   "sha256": "bcdb15c2f26f0740f3b7e38c10bc9864913297c92117dcd97cc84bf9205b6632"
+  },
+  "public/home-v2/privacy-avatar.webp": {
+   "sha256": "bbcc3a70c57dc4c98b279c0cfbe57f4162926ac7c351fefd2f43016e8ae96b67"
+  },
+  "public/home-v2/why-family.webp": {
+   "sha256": "7d0e63611f9942431b17545efb6008cb517b33cfa06c90dada0d040e4696fafb"
+  },
+  "public/home-v2/why-story.webp": {
+   "sha256": "ad728e8980fff26c694f1ba1a2acb95d5e412f2ed97ca11b56f5be38186e69ed"
+  },
+  "public/llms-full.txt": {
+   "sha256": "69c14b9e2e0c634c97b21f9ca01fbc12f6f194a149894d19130dcab05a14aa9c"
+  },
+  "public/llms.txt": {
+   "sha256": "d382dc6283bfb28243eb1ff1438644e158ef5472ab1c93ad015d56b981b4e133"
+  },
+  "public/logo.svg": {
+   "sha256": "a5f9f718ea2c0a83350cc138bd215902054c9e01f7873d3801dfee68961fd1fa"
+  },
+  "public/manifest.webmanifest": {
+   "sha256": "66f648536d1376f93cdfb8904c2630eb6132d2414ecc463af480f6fd53ac800b"
+  },
+  "public/pwa-192.png": {
+   "sha256": "bd16ae2758eba6edb94deddcd146e86eecdee5781bdd7738a38870e8bbe4a888"
+  },
+  "public/pwa-512-maskable.png": {
+   "sha256": "9618a237d0c3176703e6c7399772b32f8f443aed9c6485de0bc9d7b9d611cd5c"
+  },
+  "public/pwa-512.png": {
+   "sha256": "4bdc5ee16c3ac9eb19014f3c505c8fdf2f5acb5df6c6b4a1c83bd1237be8c181"
+  },
+  "public/robots.txt": {
+   "sha256": "84df91ea8c5176c6ebc5a015ba444d176fe68407d9e02308d7f7219a451632f0"
+  },
+  "public/shadikabbo-favicon.png": {
+   "sha256": "70ef2b60f793c3eb10ca05c29fe1d842bddedb6f10b0001c273fdd1c2a7a3399"
+  },
+  "public/shadikabbo-logo-mark.png": {
+   "sha256": "a616f537dcbb981aa83b6e4b584cd0ffc9ea012010b48e34b0acecf4725c36b9"
+  },
+  "public/shadikabbo-logo-mark.webp": {
+   "sha256": "a53b538b1bc30c2066ebd0e49cc5acb62c6ff9e14d46f6b1e039466120207c71"
+  },
+  "public/shadikabbo-main-logo.png": {
+   "sha256": "e329d7e21098bf3448a24e88ea708d52a784c9286669b955135a1d9805ae3130"
+  },
+  "public/shadikabbo-main-logo.webp": {
+   "sha256": "7b94f3fb18f52a4496906772453cc4480cac9a8fae39a70b65be46da55a48073"
+  },
+  "public/sitemap.xml": {
+   "sha256": "e20a860c4938b5a80935e73068b351af686d4eaf6ab864cb1a342d273c4c06ef"
+  },
+  "public/sw.js": {
+   "sha256": "6f20dd9bc413d6c2ab689c9d0a694d1342e7cf3e24ef8c9e5c3a5ef82388cebc"
+  }
+ }
+}

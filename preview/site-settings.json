@@ -1,0 +1,155 @@
+{
+  "noticeBadge": "জরুরি নোটিশ",
+  "bkashNumber": "01711-009988 (Merchant/Personal)",
+  "nagadNumber": "01912-778899 (Merchant/Personal)",
+  "paymentNotice": "পেমেন্ট রেফারেন্সে আপনার প্রোফাইল আইডি (যেমন: SK-2041) উল্লেখ করুন এবং ট্রানজেকশন আইডি প্রদান করুন।",
+  "helplinePhone1": "+880 1932-544011",
+  "helplinePhone2": "+880 1932-544011",
+  "whatsappNumber": "+880 1716-911882",
+  "supportEmail": "eshadikabbo@gmail.com",
+  "officeAddress": "DHANMONDI OFFICE: 2nd Floor, Mohammadia Super Market, 4 Sobhanbag Road, Dhaka 1209 UTTARA OFFICE: House #15,Sonargaon Janapoth Road,3rd Floor,Apartment 3/A Sector #12 Uttara Dhaka 1230,Bangladesh",
+  "heroHeadline": "ShadiKabbo.com-এ ",
+  "heroHighlight": "খুঁজে নিন মনের মতো জীবনসঙ্গী।",
+  "heroCenterPhone": {
+    "nameAge": "A Beautiful Beginning",
+    "imageUrl": "/api/storage/public-preview-objects/objects/uploads/a600649e-cd54-425f-ae8f-c6596aaf1e87",
+    "professionCity": "Find someone who completes "
+  },
+  "heroRightPhone": {
+    "nameAge": "Hearts. Families. Forever.",
+    "imageUrl": "/api/storage/public-preview-objects/objects/uploads/a0ed26d8-99ad-4096-bad6-fa9837800eac",
+    "professionCity": "Meaningful connections, made "
+  },
+  "featuredSectionTitle": "Featured Profiles",
+  "featuredSectionSubtitle": "Handpicked and verified biodatas ready for meaningful matrimonial connections.",
+  "callbackTitle": "Need Confidential VIP Executive Consultation?",
+  "callbackSubtitle": "For distinguished business families, physicians, bureaucrats, and overseas expatriates requiring private matrimonial representation.",
+  "callbackPhone": "+880 1932-544011",
+  "callbackCounselor": "Our lead counselor Sharmin Akter ",
+  "callbackButtonText": "VIP Callback",
+  "authorityDeskHours": "সকাল ১০:০০ - রাত ১০:০০",
+  "featuredProfileIds": [
+    "homepage-preview-1",
+    "homepage-preview-2",
+    "homepage-preview-3"
+  ],
+  "membershipSectionTitle": "Transparent, Dignified Membership Plans",
+  "membershipSectionSubtitle": "Select an honorable tier tailored for your family or individual matchmaking path.",
+  "authorityDeskTagline": "শাদী কাব্য অফিসিয়াল রিলেশনশিপ সার্ভিস",
+  "noticeTickerText": "Hello ",
+  "heroSubtitle": "Choose the dignified matrimonial search tailored to your family.",
+  "countrySectionTitle": "Find Matches by Country & Expat Community",
+  "countrySectionSubtitle": "Connect with eligible Bengali candidates residing locally across Bangladesh or settled in key global diaspora hubs worldwide.",
+  "rocketNumber": "01819-334455 (Personal)",
+  "noticeTickerEnabled": true,
+  "statProfilesCount": "25,000+ Verified Candidates",
+  "statWeddingsCount": "4,850+ Weddings",
+  "statTrustBadge": "100% NID & Family Privacy",
+  "noticeEnabled": true,
+  "noticeText": "শুভ উদ্বোধন উপলক্ষে সকল মেম্বারশিপ প্যাকেজে বিশেষ ছাড় চলছে! ভেরিফাইড পাত্র-পাত্রী খুঁজতে এখনই রেজিস্ট্রেশন করুন। হেল্পলাইন: +880 1711-009988",
+  "heroLeftPhone": {
+    "nameAge": "Meaningful Connections",
+    "imageUrl": "/api/storage/public-preview-objects/objects/uploads/c0aaa405-1a77-47ac-9f06-1ac1675f6cd3",
+    "professionCity": "Where hearts meet, "
+  },
+  "featuredDisplayMode": "demo",
+  "featuredProfiles": [
+    {
+      "id": "homepage-preview-1",
+      "age": 29,
+      "bio": "Software engineer living in Toronto with frequent visits to Dhaka. Passionate about innovation, literature, hiking and culinary explorations. Believes in mutual respect and emotional companionship in marriage.",
+      "city": "Toronto (Frequent Dhaka travel)",
+      "name": "Faria Akter",
+      "avatar": "/api/storage/public-preview-objects/objects/uploads/8fdb0d18-15cc-4118-8e05-26b95d697870",
+      "gender": "Female",
+      "country": "Canada",
+      "education": "Masters",
+      "profession": "Senior Software Engineer"
+    },
+    {
+      "id": "homepage-preview-2",
+      "age": 26,
+      "bio": "Compassionate medical doctor specializing in pediatrics. Loves classical Bengali music, traveling, and spending peaceful weekends with family. Looking for an educated, humble, and supportive life partner.",
+      "city": "Dhaka",
+      "name": "Dr. Nusrat Jahan",
+      "avatar": "/api/storage/public-preview-objects/objects/uploads/3066c900-b4b6-4436-91d5-d04e3630b7d4",
+      "gender": "Female",
+      "country": "Bangladesh",
+      "education": "Medical Degree (MBBS)",
+      "profession": "Medical Doctor"
+    },
+    {
+      "id": "homepage-preview-3",
+      "age": 31,
+      "bio": "Chartered Accountant with a deep appreciation for ethics, simple living, and Islamic values. Enjoys squash, reading autobiographies, and community volunteering.",
+      "city": "Dhaka",
+      "name": "Tanzirul Islam",
+      "avatar": "/api/storage/public-preview-objects/objects/uploads/2f469bd9-c3a2-4cc3-bea3-cb44ee923629",
+      "gender": "Male",
+      "country": "Bangladesh",
+      "education": "Chartered Accountancy",
+      "profession": "Finance & Audit Director"
+    }
+  ],
+  "countryCards": [
+    {
+      "id": "bd",
+      "flag": "BD",
+      "name": "Bangladesh",
+      "image": "/api/storage/public-preview-objects/objects/uploads/f2cfb289-5586-49f4-9478-d8be111f9bc2",
+      "cityName": "Dhaka City",
+      "highlight": "Metropolitan & Heritage",
+      "candidateCount": "15,200+ Candidates"
+    },
+    {
+      "id": "usa",
+      "flag": "US",
+      "name": "United States",
+      "image": "/api/storage/public-preview-objects/objects/uploads/7b125896-50c6-40f8-b43a-a12f659d3dda",
+      "cityName": "New York City",
+      "highlight": "Manhattan & Expat Hubs",
+      "candidateCount": "4,100+ Candidates"
+    },
+    {
+      "id": "uk",
+      "flag": "UK",
+      "name": "United Kingdom",
+      "image": "/api/storage/public-preview-objects/objects/uploads/efee688a-85ef-42d7-8b98-3254a859cc24",
+      "cityName": "London",
+      "highlight": "Greater London & Diaspora",
+      "candidateCount": "2,950+ Candidates"
+    },
+    {
+      "id": "canada",
+      "flag": "CA",
+      "name": "Canada",
+      "image": "/api/storage/public-preview-objects/objects/uploads/c63a22c1-34e0-4209-9f83-d4a93d18c3cf",
+      "cityName": "Toronto",
+      "highlight": "Downtown & Ontario Hub",
+      "candidateCount": "2,100+ Candidates"
+    }
+  ],
+  "homePromoBanner": {
+    "label": "",
+    "altText": "International Connection Fest 2027 — marriage event. Click to get ticket information.",
+    "enabled": false,
+    "linkUrl": "https://crm.shadikabbo.com/ticket/",
+    "version": 1797501529738,
+    "imageUrl": "/api/storage/public-preview-objects/objects/uploads/8956da61-8b0a-4300-929d-c9f71cb8854b",
+    "buttonText": "",
+    "openInNewTab": true
+  },
+  "popupAd": {
+    "endsAt": "2027-01-30",
+    "altText": "",
+    "enabled": false,
+    "linkUrl": "https://shadikabbo.com/register",
+    "version": 1798106781196,
+    "imageUrl": "/api/storage/public-preview-objects/objects/uploads/b5461432-4620-46b4-a794-9808dc58ba91",
+    "startsAt": "2026-11-28",
+    "frequency": "always",
+    "buttonText": "",
+    "openInNewTab": true,
+    "closeDelaySeconds": 5
+  }
+}

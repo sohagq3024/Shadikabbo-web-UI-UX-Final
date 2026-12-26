@@ -1,0 +1,22 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /account
+
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /admin
+Disallow: /account
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /admin
+Disallow: /account
+
+User-agent: Google-Extended
+Allow: /
+Disallow: /admin
+Disallow: /account
+
+Sitemap: https://shadikabbo.com/sitemap.xml
+# Curated company information for AI systems: https://shadikabbo.com/llms.txt

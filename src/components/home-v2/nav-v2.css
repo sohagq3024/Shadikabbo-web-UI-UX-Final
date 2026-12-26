@@ -1,0 +1,441 @@
+/* Homepage top bar (crisp white + Shadikabbo navy & crimson logo colors).
+   Only active when the header has .hv2-nav or .site-pill-nav.
+   The logo image itself is never recoloured. */
+.hv2-nav{
+  top:0!important;
+  padding-inline:0!important;
+}
+.homepage-site>main{
+  width:100%;
+  margin-inline:auto;
+}
+@media(min-width:901px){
+  .homepage-site>main{
+    width:min(88vw,1320px);
+  }
+  .hv2-nav{
+    width:min(88vw,1320px)!important;
+    margin-inline:auto!important;
+  }
+}
+@media(min-width:641px) and (max-width:900px){
+  .homepage-site>main{
+    width:94vw;
+  }
+  .hv2-nav{
+    width:94vw!important;
+    margin-inline:auto!important;
+  }
+}
+@media(max-width:640px){
+  .homepage-site>main{
+    width:100%;
+  }
+  .hv2-nav{
+    width:100%!important;
+    margin-inline:0!important;
+  }
+}
+.hv2-nav>.pointer-events-auto{
+  width:100%!important;
+  max-width:none!important;
+  padding-inline:clamp(12px,2vw,28px)!important;
+  border:0!important;
+  border-bottom:1px solid #E3E7F2!important;
+  border-radius:0!important;
+  background:rgba(255,255,255,.96)!important;
+  box-shadow:0 6px 20px -16px rgba(17,22,90,.16)!important;
+  color:#11165A!important;
+  -webkit-backdrop-filter:blur(6px);
+  backdrop-filter:blur(6px);
+  transition:box-shadow .18s ease,background-color .18s ease;
+}
+.hv2-nav>.pointer-events-auto>.flex{height:58px!important}
+.hv2-nav .hv2-brand-plate{
+  width:max-content;
+  padding:2px 4px;
+  border:0;
+  border-radius:8px;
+  background:#fff;
+  box-shadow:none;
+}
+.hv2-nav .hv2-brand-plate img{display:block}
+.hv2-nav nav a[aria-current="page"]{
+  color:#D91B2B!important;
+  background:transparent!important;
+  border-color:transparent!important;
+  box-shadow:none!important;
+}
+.hv2-nav nav a[aria-current="page"]::after{
+  content:"";
+  position:absolute;
+  left:50%;
+  bottom:2px;
+  width:22px;
+  height:2px;
+  border-radius:2px;
+  background:#D91B2B;
+  transform:translateX(-50%);
+}
+.hv2-nav nav a:not([aria-current="page"]),
+.hv2-nav nav button{
+  color:#1F2687!important;
+}
+.hv2-nav nav a:hover,
+.hv2-nav nav button:hover{
+  color:#D91B2B!important;
+  background:#F4F6FB!important;
+}
+.hv2-nav .hv2-search-trigger{
+  color:#1F2687;
+  border-color:#D7DCEA;
+  background:#F4F6FB;
+}
+.hv2-nav .hv2-search-trigger:hover{
+  background:#EEF1FA;
+  color:#11165A;
+}
+.hv2-nav a[href="/login"]{
+  color:#11165A!important;
+  background:#FFFFFF!important;
+  border-color:#D7DCEA!important;
+  box-shadow:none!important;
+}
+.hv2-nav a[href="/login"]:hover{
+  background:#F4F6FB!important;
+  color:#1F2687!important;
+  border-color:#1F2687!important;
+}
+.hv2-nav a[href="/register"]{
+  min-height:38px!important;
+  padding-inline:18px!important;
+  border:0!important;
+  border-radius:999px!important;
+  background:linear-gradient(135deg,#E32030,#D91B2B 60%,#B81422)!important;
+  color:#FFFFFF!important;
+  box-shadow:0 8px 20px -10px rgba(217,27,43,.55)!important;
+}
+.hv2-nav a[href="/register"]:hover{
+  background:linear-gradient(135deg,#D91B2B,#B81422)!important;
+}
+.hv2-nav a[href="/register"] svg{color:#FFFFFF!important}
+.hv2-nav>.pointer-events-auto>form[role="search"]{
+  border-color:#E3E7F2;
+  background:#FFFFFF;
+  box-shadow:0 16px 38px -24px rgba(17,22,90,.2);
+}
+.hv2-nav > .pointer-events-auto::before{
+  content:"";
+  position:absolute;
+  left:0;
+  right:0;
+  bottom:-1px;
+  height:2px;
+  background:linear-gradient(90deg,transparent,#1F2687 28%,#D91B2B 52%,#1F2687 74%,transparent);
+  opacity:.35;
+  pointer-events:none;
+}
+.hv2-nav nav a,.hv2-nav nav button{
+  padding-inline:8px!important;
+  font-size:12px!important;
+  font-family:'Plus Jakarta Sans','Hind Siliguri',system-ui,sans-serif;
+}
+.hv2-nav .group > span.bottom-1{background:#D91B2B}
+.hv2-nav .bg-\[\#1f2687\]{background:#1F2687}
+.hv2-nav .bg-\[\#1f2687\]:hover{background:#11165A}
+.hv2-nav input[type=search]{background:#fff;border-color:#D7DCEA;color:#11165A}
+.hv2-nav input[type=search]:focus{border-color:#1F2687;box-shadow:0 0 0 3px rgba(31,38,135,.12)}
+.hv2-nav .border-\[\#1f2687\]{border-color:#1F2687}
+.hv2-nav .text-\[\#1f2687\]{color:#1F2687}
+.hv2-nav .bg-blue-50{background:#EEF1FA}
+.hv2-nav .bg-slate-50{background:#F7F9FD}
+.hv2-nav .border-slate-200{border-color:#E3E7F2}
+@media(max-width:640px){
+  .hv2-nav>.pointer-events-auto{padding-inline:10px!important}
+  .hv2-nav a[href="/register"]{padding-inline:12px!important}
+}
+
+/* mobile bottom dock */
+.hv2-dock{
+  background:rgba(255,255,255,.97);
+  border-color:#E3E7F2;
+  box-shadow:0 -4px 20px -10px rgba(17,22,90,.15);
+}
+.hv2-dock > div:first-child{
+  background:linear-gradient(90deg,transparent,#1F2687 35%,#D91B2B 65%,transparent);
+  opacity:.4;
+}
+.hv2-dock .text-\[\#D91B2B\]{color:#D91B2B}
+.hv2-dock .text-slate-500,.hv2-dock .text-slate-600{color:#555E7A}
+.hv2-dock button > span.absolute.inset-0\.5{background:#EEF1FA;border-color:#C7CEE8}
+
+/* Homepage canvas: pure luminous white matching the hero couple photo. */
+.homepage-site:has(.hv2-hero),
+.homepage-site{
+  background:#FFFFFF!important;
+  background-image:none!important;
+}
+
+/* Floating white Shadikabbo pill header across every public page. */
+.site-pill-nav,
+.site-pill-nav.profile-v2-nav {
+  top: 0 !important;
+  padding-inline: 0 !important;
+}
+
+.site-pill-nav > .pointer-events-auto {
+  width: 100% !important;
+  max-width: none !important;
+  padding-inline: clamp(12px, 2vw, 26px) !important;
+  border: 1px solid #E3E7F2 !important;
+  border-radius: 999px !important;
+  background: rgba(255, 255, 255, 0.96) !important;
+  color: #11165A !important;
+  box-shadow: 0 8px 24px -16px rgba(17, 22, 90, 0.16), inset 0 1px 0 rgba(255, 255, 255, 0.95) !important;
+  -webkit-backdrop-filter: blur(6px);
+  backdrop-filter: blur(6px);
+  transition: border-color 160ms ease, box-shadow 160ms ease, background-color 160ms ease;
+}
+
+.site-pill-nav > .pointer-events-auto:hover {
+  border-color: #C7CEE8 !important;
+  box-shadow: 0 12px 34px -16px rgba(17, 22, 90, 0.22) !important;
+}
+
+.site-pill-nav > .pointer-events-auto::before {
+  content: none !important;
+}
+
+.site-pill-nav > .pointer-events-auto > .flex {
+  height: 58px !important;
+}
+
+.site-pill-nav .hv2-brand-plate {
+  border-radius: 7px;
+  box-shadow: none;
+  background: transparent;
+}
+
+.site-pill-nav nav a[aria-current="page"] {
+  color: #D91B2B !important;
+  background: #FFF1F2 !important;
+  border: 1px solid #FECDD3 !important;
+  box-shadow: none !important;
+}
+
+.site-pill-nav nav a[aria-current="page"]::after {
+  content: none !important;
+}
+
+.site-pill-nav nav a:not([aria-current="page"]),
+.site-pill-nav nav button {
+  color: #1F2687 !important;
+}
+
+.site-pill-nav nav a:hover,
+.site-pill-nav nav button:hover {
+  color: #D91B2B !important;
+  background: #F4F6FB !important;
+}
+
+.site-pill-nav .hv2-search-trigger {
+  width: 36px;
+  height: 36px;
+  color: #1F2687;
+  border-color: #D7DCEA;
+  background: #F4F6FB;
+}
+
+.site-pill-nav .hv2-search-trigger:hover {
+  background: #EEF1FA;
+  color: #11165A;
+}
+
+.site-pill-nav .flex.lg\:hidden a[href="/login"] {
+  color: #11165A !important;
+  background: #FFFFFF !important;
+  border-color: #D7DCEA !important;
+  box-shadow: none !important;
+}
+
+.site-pill-nav .flex.lg\:hidden a[href="/register"] {
+  min-height: 36px;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #E32030, #D91B2B) !important;
+  color: #FFFFFF !important;
+  box-shadow: 0 8px 20px -10px rgba(217, 27, 43, 0.55);
+}
+
+.site-pill-nav .flex.lg\:hidden a[href="/register"] svg {
+  color: #FFFFFF !important;
+}
+
+.site-pill-nav .flex.lg\:hidden button.site-pill-mobile-user {
+  border-color: #D7DCEA;
+  background: #F4F6FB;
+  color: #11165A;
+}
+
+.site-pill-nav .flex.lg\:hidden button.site-pill-mobile-action {
+  color: #1F2687;
+}
+
+.site-pill-nav > .pointer-events-auto > .flex > form[role="search"] {
+  display: none !important;
+}
+
+.site-pill-nav > .pointer-events-auto > form[role="search"] {
+  border-color: #E3E7F2;
+  background: #FFFFFF;
+}
+
+@media (min-width: 901px) {
+  .site-pill-nav {
+    width: min(88vw, 1320px) !important;
+    margin-inline: auto !important;
+  }
+}
+
+@media (min-width: 641px) and (max-width: 900px) {
+  .site-pill-nav {
+    width: 94vw !important;
+    margin-inline: auto !important;
+  }
+}
+
+@media (max-width: 640px) {
+  .site-pill-nav {
+    width: 100% !important;
+    margin-inline: 0 !important;
+  }
+
+  .site-pill-nav > .pointer-events-auto {
+    width: calc(100% - 20px) !important;
+    padding-inline: 10px !important;
+  }
+
+  .site-pill-nav > .pointer-events-auto > .flex {
+    height: 54px !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .site-pill-nav *,
+  .site-pill-nav > .pointer-events-auto {
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Homepage Membership Packages: crisp white cards with Shadikabbo Navy & Crimson */
+#membership-section.home-membership-theme{
+  background:#F6F8FC!important;
+  color:#11165A!important;
+  border-top:1px solid #E3E7F2;
+  border-bottom:1px solid #E3E7F2;
+}
+#membership-section.home-membership-theme>.absolute.inset-0,
+#membership-section.home-membership-theme>.absolute.-top-40,
+#membership-section.home-membership-theme>.absolute.-bottom-40{
+  display:none!important;
+}
+#membership-section.home-membership-theme h2,
+#membership-section.home-membership-theme h2 span:last-child{
+  color:#11165A!important;
+  text-shadow:none!important;
+  filter:none!important;
+}
+#membership-section.home-membership-theme h2 span:first-child{
+  background-image:linear-gradient(90deg,#1F2687,#D91B2B)!important;
+  -webkit-background-clip:text!important;
+  background-clip:text!important;
+  color:transparent!important;
+  filter:none!important;
+}
+#membership-section.home-membership-theme p{
+  color:#555E7A;
+}
+#membership-section.home-membership-theme .grid>div{
+  background:#FFFFFF!important;
+  color:#11165A!important;
+  border:1px solid #DCE1F0!important;
+  box-shadow:0 10px 28px -20px rgba(17,22,90,.18)!important;
+}
+#membership-section.home-membership-theme .grid>div[class*="border-amber-400/90"]{
+  background:#FFFFFF!important;
+  border:2px solid #1F2687!important;
+  box-shadow:0 20px 44px -22px rgba(31,38,135,.28)!important;
+}
+#membership-section.home-membership-theme .grid>div h3{
+  color:#11165A!important;
+}
+#membership-section.home-membership-theme .grid>div .text-white,
+#membership-section.home-membership-theme .grid>div [class*="text-slate-200"],
+#membership-section.home-membership-theme .grid>div [class*="text-slate-300"],
+#membership-section.home-membership-theme .grid>div [class*="text-amber-200"],
+#membership-section.home-membership-theme .grid>div [class*="text-amber-300"],
+#membership-section.home-membership-theme .grid>div [class*="text-rose-200"],
+#membership-section.home-membership-theme .grid>div [class*="text-rose-300"],
+#membership-section.home-membership-theme .grid>div [class*="text-cyan-200"],
+#membership-section.home-membership-theme .grid>div [class*="text-cyan-300"]{
+  color:#333B5C!important;
+}
+#membership-section.home-membership-theme .grid>div span[class*="text-xl"],
+#membership-section.home-membership-theme .grid>div span[class*="text-2xl"],
+#membership-section.home-membership-theme .grid>div span[class*="text-3xl"]{
+  color:#11165A!important;
+}
+#membership-section.home-membership-theme .grid>div [class*="bg-white/10"],
+#membership-section.home-membership-theme .grid>div [class*="bg-white/15"]{
+  background:#F4F6FB!important;
+  border-color:#E3E7F2!important;
+}
+#membership-section.home-membership-theme .grid>div > div[class*="absolute"][class*="bg-gradient-to-r"]{
+  background:#1F2687!important;
+  color:#FFFFFF!important;
+}
+#membership-section.home-membership-theme .grid>div[class*="border-amber-400/90"] > div[class*="absolute"][class*="bg-gradient-to-r"]{
+  background:#D91B2B!important;
+  color:#FFFFFF!important;
+}
+#membership-section.home-membership-theme .grid>div > div[class*="absolute"] svg{
+  color:#FFFFFF!important;
+}
+#membership-section.home-membership-theme button[class*="from-blue-600"],
+#membership-section.home-membership-theme button[class*="from-rose-600"]{
+  background:#1F2687!important;
+  color:#FFFFFF!important;
+  box-shadow:0 8px 18px -12px rgba(17,22,90,.45)!important;
+}
+#membership-section.home-membership-theme button[class*="from-[#D91B2B]"]{
+  background:#D91B2B!important;
+  color:#FFFFFF!important;
+  box-shadow:0 8px 20px -10px rgba(217,27,43,.5)!important;
+}
+#membership-section.home-membership-theme .grid>div button .text-white,
+#membership-section.home-membership-theme .grid>div button{
+  color:#FFFFFF!important;
+}
+#membership-section.home-membership-theme .grid svg[class*="text-[#D91B2B]"]{
+  color:#D91B2B!important;
+}
+#membership-section.home-membership-theme [class*="border-amber-400/35"]{
+  background:#EEF1FA!important;
+  border-color:#C7CEE8!important;
+  box-shadow:none!important;
+}
+#membership-section.home-membership-theme [class*="border-amber-400/35"] span{
+  background-image:none!important;
+  color:#1F2687!important;
+}
+#membership-section.home-membership-theme [class*="border-amber-400/35"] svg{
+  color:#D91B2B!important;
+}
+#membership-section.home-membership-theme [class*="border-slate-100/15"]{
+  border-color:#E3E7F2!important;
+}
+#membership-section.home-membership-theme .grid>div > div:first-of-type + div{
+  color:#11165A;
+}
+#membership-section.home-membership-theme [class*="text-amber-400/90"]{
+  color:#D91B2B!important;
+}

@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#1f2687" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Shadiabbo Website" />
+    <title>Shadikabbo | Matrimonial Platform in Bangladesh and Abroad</title>
+    <meta name="description" content="Find matrimonial profiles in Bangladesh and abroad with Shadikabbo. Browse biodata, explore matchmaking services, read platform reviews, and register online." />
+    <link rel="canonical" href="https://shadikabbo.com/" />
+    <meta property="og:title" content="Shadikabbo | Matrimonial Platform in Bangladesh and Abroad" />
+    <meta property="og:description" content="Find matrimonial profiles in Bangladesh and abroad with Shadikabbo. Browse biodata, explore matchmaking services, read platform reviews, and register online." />
+    <meta property="og:url" content="https://shadikabbo.com/" />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Shadikabbo | Matrimonial Platform in Bangladesh and Abroad" />
+    <meta name="twitter:description" content="Find matrimonial profiles in Bangladesh and abroad with Shadikabbo. Browse biodata, explore matchmaking services, read platform reviews, and register online." />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Organization",
+            "@id": "https://shadikabbo.com/#organization",
+            "name": "Shadikabbo.com",
+            "description": "A Bangladeshi matrimonial media service for individuals and families seeking serious, respectful matchmaking.",
+            "url": "https://shadikabbo.com/",
+            "logo": "https://shadikabbo.com/shadikabbo-main-logo.webp",
+            "foundingDate": "2015-05-20",
+            "areaServed": ["Bangladesh", "Worldwide"],
+            "employee": [
+              { "@type": "Person", "name": "Musa Sharmin", "jobTitle": "Owner and Chief Executive Officer" },
+              { "@type": "Person", "name": "Atik Hasan", "jobTitle": "Managing Director" },
+              { "@type": "Person", "name": "Ahsan Habib Sohag", "jobTitle": "General Manager" },
+              { "@type": "Person", "name": "Marufa Akter", "jobTitle": "Uttara Branch Manager" },
+              { "@type": "Person", "name": "Sumaiya Akter", "jobTitle": "Dhanmondi Branch Manager" }
+            ],
+            "location": [
+              {
+                "@type": "Place",
+                "name": "Uttara Head Office",
+                "address": {
+                  "@type": "PostalAddress",
+                  "streetAddress": "House #15, Sonargaon Janapath Road, 3rd Floor, Apartment 3/A, Sector #12",
+                  "addressLocality": "Uttara, Dhaka",
+                  "postalCode": "1230",
+                  "addressCountry": "BD"
+                }
+              },
+              {
+                "@type": "Place",
+                "name": "Dhanmondi Office",
+                "address": {
+                  "@type": "PostalAddress",
+                  "streetAddress": "2nd Floor, Mohammadia Super Market, 4 Sobhanbag Road",
+                  "addressLocality": "Dhaka",
+                  "postalCode": "1209",
+                  "addressCountry": "BD"
+                }
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://shadikabbo.com/#website",
+            "name": "Shadikabbo.com",
+            "url": "https://shadikabbo.com/",
+            "publisher": { "@id": "https://shadikabbo.com/#organization" },
+            "inLanguage": ["en", "bn"]
+          }
+        ]
+      }
+    </script>
+    <link rel="icon" href="%BASE_URL%shadikabbo-favicon.png" type="image/png" />
+    <link rel="manifest" href="%BASE_URL%manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="%BASE_URL%pwa-192.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=Sora:wght@600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=Sora:wght@600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap"></noscript>
+    <script>
+      (() => {
+        const isStandalone = window.matchMedia('(display-mode: standalone)').matches
+          || navigator.standalone === true;
+        if (isStandalone) document.documentElement.classList.add('pwa-installed');
+      })();
+    </script>
+    <style>
+      #app-startup {
+        position: fixed;
+        inset: 0;
+        z-index: 99999;
+        display: none;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 14px;
+        padding: 24px;
+        background: radial-gradient(ellipse at 50% 40%, #34439a 0%, #16205b 64%, #0d153f 100%);
+        color: #fff;
+        font-family: system-ui, sans-serif;
+        text-align: center;
+        transition: opacity 180ms ease;
+      }
+      html.pwa-installed #app-startup { display: flex; }
+      #app-startup img { display: block; width: min(74vw, 360px); height: auto; padding: 12px; border-radius: 16px; background: #fff; }
+      #app-startup h1 { margin: 8px 0 0; font-size: clamp(1.35rem, 4vw, 1.85rem); font-weight: 800; letter-spacing: .01em; }
+      #app-startup p { margin: 0; color: #dbe4ff; font-size: .9rem; }
+      #app-startup .app-startup-indicator { width: 30px; height: 3px; margin-top: 8px; overflow: hidden; border-radius: 999px; background: #d91b2b; animation: app-startup-pulse 1.1s ease-in-out infinite alternate; }
+      #app-startup.app-startup--leaving { opacity: 0; pointer-events: none; }
+      @keyframes app-startup-pulse { from { transform: scaleX(.55); opacity: .6; } to { transform: scaleX(1); opacity: 1; } }
+      @media (prefers-reduced-motion: reduce) { #app-startup, #app-startup .app-startup-indicator { animation: none; transition: none; } }
+    </style>
+  </head>
+  <body class="bg-[#f4f6fb] text-slate-900 antialiased selection:bg-rose-500 selection:text-white">
+    <div id="app-startup" role="status" aria-live="polite">
+      <img src="%BASE_URL%shadikabbo-main-logo.webp" alt="Shadikabbo full logo" />
+      <h1>Shadiabbo Website</h1>
+      <p>Matrimonial Platform in Bangladesh and Abroad</p>
+      <span class="app-startup-indicator" aria-hidden="true"></span>
+    </div>
+    <div id="root"></div>
+    <script type="module" src="/preview/main.tsx"></script>
+  </body>
+</html>
+

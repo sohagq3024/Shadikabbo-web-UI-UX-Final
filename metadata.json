@@ -1,0 +1,5 @@
+{
+  "name": "Shadikabbo UI",
+  "description": "UI-only version of Shadikabbo.com with sample data. Design changes go back to the real site through the handoff folder.",
+  "requestFramePermissions": []
+}

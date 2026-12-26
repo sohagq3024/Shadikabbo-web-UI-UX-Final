@@ -1,0 +1,7 @@
+Ai zip ta Google AI Studio theke ana amar Shadikabbo UI project (sathe ache handoff folder). Design change gulo Replit er jonno ready koro:
+
+1. AGENTS.md ar handoff/ folder ta poro.
+2. "node handoff/make-replit-package.mjs --check" chalao. handoff folder na thakle ba change hoye gele amar original Shadikabbo-UI zip theke nao.
+3. STOP ba WARNING ashle karon dekhe thik koro. Logo, logo color, ID card / CV design ar server er sathe connection kokhono nosto hobe na. Lock kora file ami na bolle allow korbe na.
+4. Amar Replit er latest source zip thakle tar upor package ta boshiye typecheck ar build test koro.
+5. Package ta zip kore dao, ar ki ki bodleche Banglay chhoto kore bolo.

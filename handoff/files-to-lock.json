@@ -1,0 +1,11 @@
+{
+  "why": "These files must not change in a design update. The package maker refuses them unless the owner approves with --allow <path>.",
+  "exact": [
+    "src/main.tsx", "src/apiAdapter.ts", "src/pwa.ts",
+    "src/auth/LocalAuthContext.tsx", "src/utils/profilePhotoUpload.ts",
+    "src/components/common/BrandLogo.tsx", "src/components/common/ProfileCv.tsx",
+    "public/sw.js", "public/robots.txt", "public/sitemap.xml", "public/manifest.webmanifest",
+    "public/logo.svg", "public/favicon.svg"
+  ],
+  "startsWith": ["public/shadikabbo-", "public/pwa-", "public/eps/", "src/assets/eps/"]
+}

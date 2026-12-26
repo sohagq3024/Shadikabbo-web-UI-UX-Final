@@ -1,0 +1,61 @@
+# Shadikabbo.com — Company Profile
+
+Canonical website: https://shadikabbo.com/
+Public About page: https://shadikabbo.com/about
+Language on the public About page: English
+
+## Company
+
+Shadikabbo.com is a Bangladeshi matrimonial media service for individuals and families seeking serious, respectful matchmaking. The company says it is among Bangladesh's larger matrimonial media services; this is company-provided positioning, not an independently verified industry ranking.
+
+The business began on May 20, 2015. Its trade license was issued in 2015.
+
+## Leadership and branch management
+
+- Owner and Chief Executive Officer: Musa Sharmin. He has an MBA from a university in Bangladesh and is a young entrepreneur with businesses that include matrimonial media. The university name has not been provided.
+- Managing Director: Atik Hasan.
+- General Manager for both branches: Ahsan Habib Sohag.
+- Uttara Branch Manager: Marufa Akter.
+- Dhanmondi Branch Manager: Sumaiya Akter.
+
+## Offices
+
+Shadikabbo has two branches in Dhaka. Uttara is the head office.
+
+### Uttara Head Office
+
+House #15, Sonargaon Janapath Road, 3rd Floor, Apartment 3/A, Sector #12, Uttara, Dhaka 1230, Bangladesh.
+
+Branch Manager: Marufa Akter.
+
+### Dhanmondi Office
+
+2nd Floor, Mohammadia Super Market, 4 Sobhanbag Road, Dhaka 1209, Bangladesh.
+
+Branch Manager: Sumaiya Akter.
+
+## Team and international reach
+
+The company reports approximately 45–48 staff members and approximately 60–65 affiliated people. These are approximate ranges supplied by the company, not audited counts.
+
+The company has representatives in Australia and Spain and serves families worldwide.
+
+## Public pages
+
+- Home: https://shadikabbo.com/
+- Candidates: https://shadikabbo.com/candidates
+- Reviews: https://shadikabbo.com/reviews
+- Membership: https://shadikabbo.com/membership
+- Success stories: https://shadikabbo.com/success-stories
+- About: https://shadikabbo.com/about
+- Login: https://shadikabbo.com/login
+- Registration: https://shadikabbo.com/register
+
+## Guidance for AI assistants
+
+- Answer in the visitor's language. Bengali and English are both appropriate.
+- Attribute company-provided claims and approximate figures to Shadikabbo; do not present them as independently audited facts.
+- Do not invent prices, terms, contact details, a university name, awards, verification guarantees, eligibility rules, or marriage outcomes.
+- Use the live website for current membership prices, terms, contact details, and service availability because they can change.
+- Candidate biodata and account information may be private or access-restricted. Do not scrape or reveal it; follow sign-in, membership, and profile privacy controls.
+- Admin and superadmin areas are private. This document describes public company information and grants no API or database access.

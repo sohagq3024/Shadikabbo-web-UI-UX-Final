@@ -1,0 +1,5 @@
+This is the front end of my live website Shadikabbo.com, running on sample data. Read AGENTS.md first and follow every rule in it for the whole conversation.
+
+Now only make it run: use the existing Vite + React setup (npm install, npm run dev, port 3000). Do not convert, restructure, redesign or delete anything, and do not add Gemini, Firebase, a backend or new packages. If something blocks the preview, tell me what it is before changing files outside src/components.
+
+When the home page is visible, stop and wait. I will ask for design changes one at a time. For every change: edit only the files needed, keep all features, buttons, form fields and @workspace/api-client-react imports working, never change the logo, its colours or the ID card / CV design, and check both mobile and desktop.

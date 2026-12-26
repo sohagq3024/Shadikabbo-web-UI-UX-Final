@@ -1,0 +1,64 @@
+[
+  {
+    "id": "free",
+    "name": "Free",
+    "nameBangla": "ফ্রি",
+    "priceBdt": 0,
+    "durationMonths": 0,
+    "description": "Start your matrimonial journey",
+    "features": [
+      "Profile creation",
+      "Basic discovery"
+    ],
+    "isActive": true,
+    "proposalLimit": 0,
+    "dailyProposalLimit": 0
+  },
+  {
+    "id": "basic",
+    "name": "Basic Package",
+    "nameBangla": "বেসিক প্যাকেজ",
+    "priceBdt": 20000,
+    "durationMonths": 3,
+    "description": "Active matrimonial search",
+    "features": [
+      "30 Verified Proposals",
+      "15 Contact Unlocks"
+    ],
+    "isActive": true,
+    "proposalLimit": 30,
+    "dailyProposalLimit": 3
+  },
+  {
+    "id": "standard",
+    "name": "Standard Package",
+    "nameBangla": "স্ট্যান্ডার্ড প্যাকেজ",
+    "priceBdt": 35000,
+    "durationMonths": 6,
+    "description": "Comprehensive matchmaking",
+    "features": [
+      "80 Verified Proposals",
+      "50 Contact Unlocks",
+      "Matchmaker support"
+    ],
+    "isActive": true,
+    "proposalLimit": 80,
+    "dailyProposalLimit": 8
+  },
+  {
+    "id": "special",
+    "name": "Special VIP Package",
+    "nameBangla": "স্পেশাল ভিআইপি প্যাকেজ",
+    "priceBdt": 50000,
+    "durationMonths": 12,
+    "description": "Executive white-glove matchmaking",
+    "features": [
+      "Unlimited proposals",
+      "Confidential profile mode",
+      "VIP concierge"
+    ],
+    "isActive": true,
+    "proposalLimit": null,
+    "dailyProposalLimit": 10
+  }
+]
